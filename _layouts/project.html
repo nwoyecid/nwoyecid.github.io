@@ -76,7 +76,9 @@ layout: default
             <div class="project-paper-info">
               <span class="project-paper-venue">{{ paper.venue }}</span>
               <h4>
-                {% if paper.url %}
+                {% if paper.project_page %}
+                <a href="{{ paper.project_page | relative_url }}">{{ paper.title }}</a>
+                {% elsif paper.url %}
                 <a href="{{ paper.url }}" target="_blank">{{ paper.title }}</a>
                 {% else %}
                 {{ paper.title }}
@@ -85,14 +87,6 @@ layout: default
               {% if paper.note and paper.note != "" %}
               <p class="project-paper-note">{{ paper.note }}</p>
               {% endif %}
-              <div class="project-paper-links">
-                {% if paper.project_page %}
-                <a href="{{ paper.project_page | relative_url }}" class="project-paper-link">Project Page</a>
-                {% endif %}
-                {% if paper.url %}
-                <a href="{{ paper.url }}" target="_blank" class="project-paper-link">Paper</a>
-                {% endif %}
-              </div>
             </div>
           </div>
           {% endfor %}

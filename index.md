@@ -76,14 +76,41 @@ title: Home
     </div>
     <div class="news-list" id="newsList">
       {% for item in site.data.news %}
-      <div class="news-item" {% if forloop.index > 5 %}style="display:none" data-hidden-news{% endif %}>
+      <div class="news-item" data-news-idx="{{ forloop.index0 }}">
         <span class="news-date">{{ item.year }}</span>
         <span class="news-text">{{ item.text }}</span>
       </div>
       {% endfor %}
     </div>
     {% if site.data.news.size > 5 %}
-    <button class="news-toggle" id="newsToggle" onclick="(function(){var h=document.querySelectorAll('[data-hidden-news]');var b=document.getElementById('newsToggle');if(b.dataset.open==='true'){h.forEach(function(e){e.style.display='none'});b.innerHTML='Show more &#9662;';b.dataset.open='false'}else{h.forEach(function(e){e.style.display=''});b.innerHTML='Show less &#9652;';b.dataset.open='true'}})()" data-open="false">Show more &#9662;</button>
+    <div class="news-nav" id="newsNav">
+      <button class="news-btn news-btn-prev" id="newsPrev" disabled>Newer</button>
+      <span class="news-btn-counter" id="newsCounter"></span>
+      <button class="news-btn news-btn-next" id="newsNext">Older</button>
+    </div>
+    <script>
+    (function(){
+      var PAGE = 5;
+      var items = document.querySelectorAll('#newsList .news-item');
+      var total = items.length;
+      var pages = Math.ceil(total / PAGE);
+      var cur = 0;
+      var prev = document.getElementById('newsPrev');
+      var next = document.getElementById('newsNext');
+      var counter = document.getElementById('newsCounter');
+      function show(){
+        var start = cur * PAGE;
+        var end = Math.min(start + PAGE, total);
+        items.forEach(function(el, i){ el.style.display = (i >= start && i < end) ? '' : 'none'; });
+        prev.disabled = cur === 0;
+        next.disabled = cur >= pages - 1;
+        counter.textContent = (cur + 1) + ' / ' + pages;
+      }
+      prev.addEventListener('click', function(){ if(cur > 0){ cur--; show(); } });
+      next.addEventListener('click', function(){ if(cur < pages - 1){ cur++; show(); } });
+      show();
+    })();
+    </script>
     {% endif %}
   </div>
 </section>

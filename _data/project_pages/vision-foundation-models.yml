@@ -4,24 +4,31 @@
 
 title: "Vision Foundation Models"
 status: ongoing
-tagline: "Pre-training large-scale models for surgical visual understanding"
+tagline: "Large-scale visual and multimodal foundation models for general and domain-specific perception"
 
 intro: >
-  This project investigates how foundation models, pre-trained on
-  large-scale visual and multimodal data, can be adapted to understand
-  surgical scenes. The work covers vision-language alignment, depth-aware
-  pre-training, hierarchical representation learning, and reasoning over
-  surgical video. The aim is to build general-purpose visual backbones
-  that transfer effectively across diverse surgical tasks such as
-  instrument detection, phase recognition, and scene captioning.
+  This project develops and studies vision foundation models for
+  both natural and specialized domains. The research covers
+  self-supervised visual pre-training, depth-aware representation
+  learning, multimodal fusion, vision-language alignment, and
+  structured visual reasoning. While the methods are designed to be
+  general-purpose, the surgical domain serves as the primary
+  application testbed, where challenges such as fine-grained
+  instrument recognition, scene understanding, and procedural
+  reasoning push the boundaries of what foundation models can do.
+  The project also contributes to foundation model research in
+  broader computer vision through work published at venues like
+  CVPR and ECCV.
 
 sections:
   - heading: "Research Directions"
     bullets:
-      - "<strong>Vision-language pre-training</strong>: Learning joint representations of surgical images and text descriptions for zero-shot and few-shot transfer to downstream tasks."
-      - "<strong>Depth-aware foundation models</strong>: Studying how RGB-D pre-training with depth signals improves representation quality for surgical perception."
-      - "<strong>Hierarchical dataset design</strong>: Creating large-scale datasets with multi-level annotations (from scene-level to instrument-level) to enable richer pre-training."
-      - "<strong>Surgical reasoning</strong>: Evaluating vision-language models on structured reasoning tasks that require understanding of surgical context, anatomy, and procedure flow."
+      - "<strong>Self-supervised visual pre-training</strong>: Learning robust visual representations from large-scale unlabeled image and video data, with applications to both natural and surgical domains."
+      - "<strong>Depth-aware foundation models</strong>: Investigating how RGB-D pre-training with depth signals improves representation quality for 3D perception and scene reconstruction."
+      - "<strong>Vision-language pre-training</strong>: Learning joint representations of images and text descriptions for zero-shot and few-shot transfer across diverse visual tasks."
+      - "<strong>Multimodal foundation models</strong>: Building models that fuse visual, language, and structural signals to reason about complex scenes in general and specialized settings."
+      - "<strong>Hierarchical dataset design</strong>: Creating large-scale datasets with multi-level annotations to enable richer pre-training for domain-specific foundation models."
+      - "<strong>Structured visual reasoning</strong>: Evaluating vision-language models on reasoning tasks that require understanding context, spatial relationships, and procedural knowledge."
 
   - heading: "Associated Papers"
     papers:

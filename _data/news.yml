@@ -7,16 +7,16 @@
 # ============================================================
 
 - year: 2027
-  text: 'SUREON accepted at <strong>WACV 2027</strong>'
+  text: '<a href="https://arxiv.org/abs/2603.06570" target="_blank">SUREON</a> accepted at <strong>WACV 2027</strong>'
 
 - year: 2027
   text: 'Invited Area Chair for <strong>IPCAI 2027</strong>'
 
 - year: 2026
-  text: 'iMED published at <strong>ECCV 2026</strong>'
+  text: '<a href="https://arxiv.org/abs/2611.04755" target="_blank">iMED</a> published at <strong>ECCV 2026</strong>'
 
 - year: 2026
-  text: 'SurgLaVi published in <strong>Medical Image Analysis</strong>'
+  text: '<a href="https://arxiv.org/abs/2509.10555" target="_blank">SurgLaVi</a> published in <strong>Medical Image Analysis</strong>'
 
 - year: 2026
   text: 'General Chair for <strong>ICDIA 2026</strong>'
@@ -25,7 +25,7 @@
   text: 'Workshop Organizer: DCA-MI at <strong>ECCV 2026</strong>'
 
 - year: 2025
-  text: '<strong>MICCAI Outstanding Reviewer 2025</strong>'
+  text: '<a href="https://www.miccai.org/about-miccai/awards/outstanding-reviewers/" target="_blank"><strong>MICCAI Outstanding Reviewer 2025</strong></a>'
 
 - year: 2025
   text: '<a href="/publications/cholectrack20/">CholecTrack20</a> accepted at <strong>CVPR 2025</strong>'

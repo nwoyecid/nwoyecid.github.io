@@ -15,7 +15,7 @@ items:
     project_page: intuitive-surgical-projects
 
   - title: "Vision Foundation Models"
-    description: "Pre-training large-scale vision and multimodal models for surgical scene understanding, covering vision-language alignment, depth-aware representations, and structured reasoning over surgical video."
+    description: "Research on large-scale visual and multimodal foundation models for general and domain-specific perception, spanning self-supervised pre-training, depth-aware representations, vision-language alignment, and structured reasoning, with the surgical domain as the primary application testbed."
     status: ongoing
     project_page: vision-foundation-models
 

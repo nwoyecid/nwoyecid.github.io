@@ -8,7 +8,7 @@ title: Biography
     <h1>Biography</h1>
 
     <p>
-      <strong>Chinedu Innocent Nwoye (CID), Ph.D.</strong> is an AI Scientist at <a href="https://www.intuitive.com" target="_blank">Intuitive</a>, California, where he develops AI models for next-generation surgical robots and contributes to research on vision foundation models and vision-language models for surgery. He is a lead inventor on multiple patent applications and co-author of multi-institution studies on robot perception, foundation models, autonomous systems, and surgical AI. He is also the Co-Founder and Chief AI Officer of BetaVoid, building AI systems that automate prototyping and engineering calculations for automotive design.
+      <strong>Chinedu Innocent Nwoye (CID), Ph.D.</strong> is an AI Scientist at <a href="https://www.intuitive.com" target="_blank">Intuitive</a>, California, where he develops AI product features for the da Vinci robotic surgical system. He is a lead inventor on multiple patent applications. Through multi-institution collaborations, he co-authors research on vision foundation models, vision-language models, robot perception, and surgical AI. He is also the Co-Founder and Chief AI Officer of BetaVoid, building AI systems that automate prototyping and engineering calculations for automotive design.
     </p>
     <p>
       Previously, he was an AI Scientific Researcher at <a href="http://icube.unistra.fr/en/">ICube laboratory</a>, France, where he began in February 2018 with research focus on developing new deep learning applications in healthcare. He was also a post-doctoral research fellow at <a href="https://camma.unistra.fr/">CAMMA</a> <a href="https://www.ihu-strasbourg.eu/institut/presentation/">IHU Strasbourg</a>, where he led pioneering efforts in Surgical Generative AI.
@@ -52,9 +52,11 @@ title: Biography
 
     <h2>Flagship Research</h2>
     <ul>
+      <li><strong>Vision Foundation Models</strong>: Multi-institution research on self-supervised visual pre-training, depth-aware representations, vision-language alignment, and structured surgical reasoning (SUREON, SurgLaVI, iMED).</li>
       <li><strong>Synthetic Surgical Data Generation (SurgGenAI)</strong>: Led a team developing diffusion-based models for text-to-image and joint image-mask generation of photorealistic surgical data at scale.</li>
       <li><strong>Surgical Tool Tracking (ANR DeepSurg)</strong>: Built weakly supervised models that cut annotation cost by ~73%, created CholecTrack20 and SurgiTrack, and integrated them into the NVIDIA Holoscan SDK.</li>
       <li><strong>Surgical Activity Modeling (CONDOR)</strong>: Built CholecT40/T45/T50 benchmarks and attention-based models for surgical action triplet recognition, and authored the ivtmetrics Python library.</li>
+      <li><strong>Computer Assisted Diagnostic</strong>: Machine learning methods for melanoma detection from dermoscopic images, cataract surgery segmentation (CATARACTS 2020), and cardiovascular disease prediction.</li>
     </ul>
 
     <h2>Technical Skills</h2>
@@ -77,9 +79,9 @@ title: Biography
 
     <h2>Awards &amp; Honours</h2>
     <ul class="awards-list">
-      <li>MICCAI Outstanding Reviewer 2025</li>
-      <li><a href="http://ed.math-spi.unistra.fr/doctorat/prix-de-these/">Prix de th&egrave;se</a>, MSII &eacute;cole doctorale, Universit&eacute; de Strasbourg, 2022</li>
-      <li><a href="https://ipcai2019.github.io/">IPCAI Audience Choice Award</a> on Best Paper Presentation, 2019</li>
+      <li><a href="https://www.miccai.org/about-miccai/awards/outstanding-reviewers/" target="_blank">MICCAI Outstanding Reviewer 2025</a></li>
+      <li><a href="http://ed.math-spi.unistra.fr/doctorat/prix-de-these/" target="_blank">Prix de th&egrave;se</a>, MSII &eacute;cole doctorale, Universit&eacute; de Strasbourg, 2022</li>
+      <li><a href="https://ipcai2019.github.io/" target="_blank">IPCAI Audience Choice Award</a> on Best Paper Presentation, 2019</li>
       <li>Best Graduating Student, Computer Science UNN, 2012</li>
       <li>NITDEF Postgraduate Scholarship, 2015</li>
       <li>MTNF Award of Academic Excellence, 2010, 2011</li>

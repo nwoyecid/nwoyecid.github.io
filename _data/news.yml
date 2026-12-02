@@ -7,28 +7,31 @@
 # ============================================================
 
 - year: 2027
-  text: '<a href="https://arxiv.org/abs/2603.06570" target="_blank">SUREON</a> accepted at <strong>WACV 2027</strong>'
+  text: '<a href="https://arxiv.org/abs/2603.06570" target="_blank">SUREON</a> accepted at WACV 2027'
 
 - year: 2027
-  text: 'Invited Area Chair for <strong>IPCAI 2027</strong>'
+  text: 'Invited Area Chair for IPCAI 2027'
 
 - year: 2026
-  text: '<a href="https://arxiv.org/abs/2611.04755" target="_blank">iMED</a> published at <strong>ECCV 2026</strong>'
+  text: 'Keynote Speaker at <a href="https://dca-in-mi.github.io/" target="_blank">DCA-MI Workshop ECCV 2026</a>'
 
 - year: 2026
-  text: '<a href="https://arxiv.org/abs/2509.10555" target="_blank">SurgLaVi</a> published in <strong>Medical Image Analysis</strong>'
+  text: '<a href="https://arxiv.org/abs/2611.04755" target="_blank">iMED</a> published at ECCV 2026'
 
 - year: 2026
-  text: 'General Chair for <strong>ICDIA 2026</strong>'
+  text: '<a href="https://arxiv.org/abs/2509.10555" target="_blank">SurgLaVi</a> published in Medical Image Analysis'
 
 - year: 2026
-  text: 'Workshop Organizer: DCA-MI at <strong>ECCV 2026</strong>'
+  text: 'Co-organizer of the <a href="https://dca-in-mi.github.io/" target="_blank">ECCV 2026 workshop on DCA-MI</a>'
+
+- year: 2026
+  text: 'General Chair for ICDIA 2026'
 
 - year: 2025
-  text: '<a href="https://www.miccai.org/about-miccai/awards/outstanding-reviewers/" target="_blank"><strong>MICCAI Outstanding Reviewer 2025</strong></a>'
+  text: 'Received MICCAI Outstanding Reviewer 2025 award'
 
 - year: 2025
-  text: '<a href="/publications/cholectrack20/">CholecTrack20</a> accepted at <strong>CVPR 2025</strong>'
+  text: '<a href="/publications/cholectrack20/">CholecTrack20</a> accepted at CVPR 2025'
 
 - year: 2025
   text: '<a href="/publications/surgitrack/">SurgiTrack</a> published in Medical Image Analysis'

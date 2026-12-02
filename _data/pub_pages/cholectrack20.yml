@@ -16,9 +16,10 @@ abstract: 'Tracking surgical tools in laparoscopic videos requires understanding
   visible in the camera view). The dataset includes 35,000+ frames with bounding box annotations, track IDs, and multi-perspective
   labels. We benchmark several tracking methods and analyze the challenges unique to each perspective.'
 links:
+  publication: "https://openaccess.thecvf.com/content/CVPR2025/papers/Nwoye_CholecTrack20_A_Multi-Perspective_Tracking_Dataset_for_Surgical_Tools_CVPR_2025_paper.pdf"
   arxiv: https://arxiv.org/abs/2312.07906
   code: https://github.com/CAMMA-public/cholectrack20
-  project: https://doi.org/10.7303/syn53182642
+  dataset: https://doi.org/10.7303/syn53182642
 citation: "@inproceedings{nwoye2025cholectrack20,\n  title={CholecTrack20: A Dataset for Multi-Class Multi-Tool Tracking in\
   \ Laparoscopic Surgery},\n  author={Nwoye, Chinedu Innocent and Elgohary, Kareem and Srinivas, Anvita and Zaid, Fauzan and\
   \ Lavanchy, Joel L. and Padoy, Nicolas},\n  booktitle={IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n\

@@ -16,7 +16,9 @@ abstract: Detecting adverse events during surgery is critical for patient safety
   RYGB dataset, BetaMixer achieves state-of-the-art performance in detecting bleeding, tissue damage, and other intraoperative
   complications.
 links:
+  publication: https://link.springer.com/chapter/10.1007/978-3-032-05141-7_18
   arxiv: https://arxiv.org/abs/2504.16749
+  dataset: https://github.com/CAMMA-public/MultiBypass140
 citation: "@inproceedings{bose2025betamixer,\n  title={Feature mixing approach for detecting intraoperative adverse events\
   \ in laparoscopic Roux-en-Y gastric bypass surgery},\n  author={Bose, Rupak and Nwoye, Chinedu Innocent and Lazo, Juan Francisco\
   \ and Lavanchy, Jo{\\\"e}l L. and Padoy, Nicolas},\n  booktitle={International Conference on Medical Image Computing and\

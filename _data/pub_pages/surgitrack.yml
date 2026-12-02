@@ -18,6 +18,7 @@ abstract: 'Tracking surgical tools in endoscopic videos is a critical task for s
 links:
   publication: https://doi.org/10.1016/j.media.2024.103438
   code: https://github.com/CAMMA-public/surgitrack
+  arxiv: https://arxiv.org/abs/2405.20333
 citation: "@article{nwoye2025surgitrack,\n  title={SurgiTrack: Fine-grained multi-class multi-tool tracking in surgical videos},\n\
   \  author={Nwoye, Chinedu Innocent and Padoy, Nicolas},\n  journal={Medical Image Analysis},\n  volume={90},\n  pages={103438},\n\
   \  year={2025},\n  publisher={Elsevier}\n}\n"

@@ -126,7 +126,7 @@
       url: "https://arxiv.org/abs/2601.18929"
 
 # ---------- 2025 ----------
-
+ 
 - title: "CholecTrack20: A multi-perspective tracking dataset for surgical tools"
   authors: "C.I. Nwoye, K. Elgohary, A. Srinivas, F. Zaid, J.L. Lavanchy, N. Padoy"
   venue: "CVPR 2025"
@@ -189,7 +189,7 @@
     - label: arXiv
       url: "https://arxiv.org/abs/2312.09066"
     - label: Code
-      url: "https://github.com/CAMMA-public/SurgicalT2I"
+      url: "https://github.com/CAMMA-public/endogen"
 
 - title: "Multi-perspective tracking of surgical tools"
   authors: "C.I. Nwoye, N. Padoy"
@@ -471,7 +471,10 @@
   icon: "assets/img/pubs/fingerprint-biometric.svg"
   desc: "Fingerprint biometric system for automated attendance tracking in firms and industries."
   first_author: true
-  project_page: fingerprint-biometric
+  # project_page: fingerprint-biometric
+  links:
+    - label: Journal
+      url: "https://www.iosrjournals.org/iosr-jmca/papers/Vol3-issue1/C0311522.pdf"
 
 - title: "Motivation for the design and implementation of a SMS slang converter for android devices"
   authors: "C.N. Udanor, C.I. Nwoye"
@@ -480,10 +483,10 @@
   icon: "assets/img/pubs/sms-converter.svg"
   desc: "Android application converting SMS slang abbreviations to standard English text."
   first_author: true
-  project_page: sms-converter
+  # project_page: sms-converter
   links:
-    - label: Scholar
-      url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9lKxBUoAAAAJ&citation_for_view=9lKxBUoAAAAJ:eQOLeE2rZwMC"
+    - label: Journal
+      url: "https://online-journals.org/index.php/i-jim/article/view/4492"
 
 # ---------- 2015 ----------
 
@@ -494,10 +497,10 @@
   icon: "assets/img/pubs/courier-app.svg"
   desc: "Interactive Android mobile application for improving courier service delivery and tracking."
   first_author: true
-  project_page: courier-app
+  # project_page: courier-app
   links:
-    - label: Scholar
-      url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9lKxBUoAAAAJ&citation_for_view=9lKxBUoAAAAJ:HoB7MX3m0LUC"
+    - label: Journal
+      url: "https://iosrjournals.org/iosr-jmca/papers/Vol2-issue2/I0225661.pdf"
 
 - title: "A model for identity verification in Nigerian E-Governance"
   authors: "B.O. Ogbuokiri, M.N. Agu, C.I. Nwoye"

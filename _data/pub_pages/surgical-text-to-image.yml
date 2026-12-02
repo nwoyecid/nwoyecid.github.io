@@ -23,7 +23,7 @@ abstract: Generating realistic surgical images from textual descriptions has sig
 links:
   publication: https://doi.org/10.1016/j.patrec.2024.12.016
   arxiv: https://arxiv.org/abs/2312.09066
-  code: https://github.com/CAMMA-public/SurgicalT2I
+  code: https://github.com/CAMMA-public/endogen
   project: https://camma-public.github.io/endogen/surgical-imagen/
 citation: |
   @article{nwoye2025surgical,

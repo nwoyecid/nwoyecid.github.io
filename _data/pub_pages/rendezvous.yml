@@ -47,6 +47,7 @@ links:
   publication: "https://doi.org/10.1016/j.media.2022.102433"
   arxiv: "https://arxiv.org/abs/2109.03223"
   code: "https://github.com/CAMMA-public/rendezvous"
+  dataset: "https://github.com/CAMMA-public/cholect50"
 
 citation: |
   @article{nwoye2022rendezvous,

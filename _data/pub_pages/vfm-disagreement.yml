@@ -1,0 +1,147 @@
+# ============================================================
+# Publication Page: Agreement in Disagreement
+# ============================================================
+# This file drives the content of /publications/vfm_disagreement/
+# Edit fields here; the template renders them automatically.
+# Any section left empty or omitted is skipped on the page.
+#
+# Sections are rendered in the order listed. Each section has:
+#   heading:  Section title (e.g. "Method", "Demo")
+#   text:     Paragraph(s) of text (HTML allowed). Optional.
+#   bullets:  List of bullet strings (HTML/bold allowed). Optional.
+#   figures:  List of {src, caption, width}. Optional.
+#             width is optional (default: 100%).
+# ============================================================
+
+# ----- Hero / Front Matter -----
+acronym: "VFM DISAGREEMENT"
+title: "Agreement in Disagreement: Probing Consensus Across Vision Foundation Model Paradigms and Tasks"
+venue: "arXiv 2026"
+year: 2026
+authors: >
+  Chinedu Nwoye, Alejandra Perez, Anita Rau, Jingpei Lu, Zhuohong He,
+  Adam Schmidt, Muhammad Abdullah Jamal, Omid Mohareri
+affiliations: >
+  <em>Intuitive Surgical, USA</em>
+summary: "A systematic study of when vision foundation models agree and disagree: agreement is binary-gated by training paradigm, disagreement tracks sample difficulty but not label efficiency, and image-level agreement cannot detect spatial annotation errors."
+
+abstract: >
+  When five vision foundation models spanning four training objectives
+  (masked reconstruction, language alignment, contrastive
+  self-distillation, joint-embedding prediction) look at the same image,
+  do they see the same thing? We study this question across eight
+  benchmarks, six experimental conditions, and over 680 controlled
+  probe-training runs (each averaged over four seeds), arriving at three
+  findings that challenge common assumptions. First, inter-model
+  agreement is not a continuous quantity: it is binary-gated by training
+  paradigm. DINOv2-B and DINOv2-L share CKA &asymp; 1.00 despite a
+  3.5&times; parameter gap, while cross-paradigm pairs fall to 0.05. An
+  exhaustive pairwise analysis (all 10 pairs, 4 datasets) confirms that
+  same-paradigm pairs always reduce ensemble accuracy, while
+  cross-paradigm pairs almost always improve it (35/36 positive,
+  p = 1.1&times;10&#8315;&#8309;), closing a 16&nbsp;pp gap on
+  CIFAR-100. Second, inter-FM disagreement reliably indexes sample
+  difficulty (&rho; up to &minus;0.48), yet difficulty-based selection,
+  including EL2N and forgetting scores, fails catastrophically at low
+  label budgets (EL2N: 33.6% vs. random 73.7% on CIFAR-100 at 10%
+  labels): label efficiency turns out to be a coverage problem, not a
+  difficulty problem. Third, image-level FM agreement cannot detect
+  spatial annotation errors (AUROC &asymp; 0.50 across four segmentation
+  datasets), and neither can Confident Learning, because global pooling
+  discards the spatial resolution that boundary errors require. These
+  findings yield concrete guidelines: select ensemble members by paradigm
+  diversity, label samples by geometric coverage, and audit spatial
+  annotations at the patch level.
+
+links:
+  arxiv: "https://arxiv.org/abs/2612.23452"
+
+citation: |
+  @article{nwoye2026agreement,
+    title={Agreement in Disagreement: Probing Consensus Across Vision Foundation Model Paradigms and Tasks},
+    author={Nwoye, Chinedu and Perez, Alejandra and Rau, Anita and Lu, Jingpei and He, Zhuohong and Schmidt, Adam and Jamal, Muhammad Abdullah and Mohareri, Omid},
+    journal={arXiv preprint arXiv:2612.23452},
+    year={2026}
+  }
+
+# ----- Page Sections (rendered in order) -----
+sections:
+  - heading: "Qualitative Overview"
+    figures:
+      - src: "/assets/img/papers/vfm-disagreement-projections.png"
+        caption: "Three complementary views of inter-FM agreement and disagreement on real data. Each row shows one query image alongside a PCA projection of all five models' retrieved neighborhoods, retrieved images, and a segmentation pair. For the easy query the five neighborhoods collapse into one tight cluster; for the hard query the color groups scatter, revealing that disagreement is a structural property of the feature space."
+
+  - heading: "Study Design"
+    text: "We place five vision foundation models across four training paradigms on the same images and measure how much they agree, where their agreement breaks down, and what that structure reveals about the data itself."
+    bullets:
+      - "<strong>Models</strong>: DINOv2-B and DINOv2-L (contrastive self-distillation, 86M and 307M params), MAE (masked reconstruction, 86M), I-JEPA (joint-embedding prediction, 632M), and CLIP (language-supervised, 151M)"
+      - "<strong>Datasets</strong>: CIFAR-10, CIFAR-100, ImageNet-100, and ImageNet-1K for classification; ADE20K, Pascal Context, COCO-Stuff, and LVIS for annotation-quality experiments"
+      - "<strong>Representation-level agreement</strong>: kNN Jaccard similarity (k=20), linear CKA, and RSA distance-matrix correlation"
+      - "<strong>Prediction-level agreement</strong>: linear-probe accuracy per model, fused into per-sample disagreement scores"
+      - "<strong>Scale</strong>: eight benchmarks, six experimental conditions, and over 680 controlled probe-training runs averaged over four seeds"
+
+  - heading: "Finding 1: Agreement Is Paradigm-Gated, Not Model-Gated"
+    text: "DINOv2-B and DINOv2-L are, in representational terms, the same model (CKA = 1.00) despite a 3.5&times; parameter gap. Scale within a paradigm introduces no additional representational diversity. MAE's generative pretext places it farthest from all other models. An ensemble of DINOv2-B and DINOv2-L is functionally a single-model system; cross-paradigm diversity, not cross-scale diversity, is what makes FM ensembles informative."
+    figures:
+      - src: "/assets/img/papers/vfm-disagreement-overview.png"
+        caption: "Overview of three central findings: (a) pairwise CKA on CIFAR-100 with the same-paradigm pair highlighted; (b) |Spearman &rho;| between inter-FM disagreement and probe error rate per dataset; (c) probe accuracy vs. training fraction on ImageNet-100."
+      - src: "/assets/img/papers/vfm-disagreement-geometry.png"
+        caption: "FM representation geometry (t-SNE, 2000 test samples per model). Each color is one model; MAE occupies a distinct region farthest from the contrastive models."
+    bullets:
+      - "Same-paradigm pairs always reduce ensemble accuracy (&Delta; &lt; 0); cross-paradigm pairs help in 35/36 cases (p = 1.1&times;10&#8315;&#8309;)"
+      - "Cross-paradigm ensembling closes a 16&nbsp;pp gap on CIFAR-100"
+      - "Greedy selection ordered by CKA distance peaks 1&ndash;2 steps earlier than random or worst-first orderings on every dataset"
+
+  - heading: "Finding 2: Disagreement Tracks Difficulty"
+    text: "Inter-FM disagreement is a statistically significant proxy for per-sample difficulty: &rho; ranges from &minus;0.34 (CIFAR-10) to &minus;0.48 (ImageNet-100), strengthening with task granularity. It is also perfectly stable across seeds (&rho; = 1.00) since it derives from fixed FM representations, not training randomness."
+    bullets:
+      - "High-disagreement samples consistently show higher probe error rates across all four datasets"
+      - "The signal weakens slightly at ImageNet-1K (&rho; = &minus;0.23), likely because greater inter-class diversity dilutes systematic model failures"
+
+  - heading: "Finding 3: Difficulty Is Not What Data-Efficient Learning Needs"
+    text: "Disagreement-based sample selection consistently underperforms geometric k-center diversity, which maximizes coverage of the representation space rather than concentrating on hard samples. Label efficiency turns out to be a coverage problem, not a difficulty problem: EL2N reaches 33.6% vs. random 73.7% on CIFAR-100 at a 10% label budget."
+    figures:
+      - src: "/assets/img/papers/vfm-disagreement-cifar100_asymmetry.png"
+        caption: "Anatomy of the paradigm-diversity gap: (a) per-class probe accuracy gain of heterogeneous over homogeneous ensembles on CIFAR-100; (b) mean gain per dataset; (c) mean within-class feature variance per model."
+      - src: "/assets/img/papers/vfm-disagreement-complementarity.png"
+        caption: "Pairwise ensemble complementarity: each point is one model pair on one dataset. Grey crosses mark the same-paradigm pair (DINOv2-B/L), which always hurts; colored markers are cross-paradigm pairs, which help in 35/36 cases."
+      - src: "/assets/img/papers/vfm-disagreement-greedy.png"
+        caption: "Greedy model selection: probe accuracy as models are added under CKA-greedy (green), worst-first (red), and random (blue) orderings. CKA-greedy peaks 1&ndash;2 steps earlier on every dataset."
+
+  - heading: "Finding 4: Image-Level Agreement Cannot Detect Spatial Annotation Errors"
+    text: "Across four segmentation benchmarks and three boundary-erosion levels (5%, 10%, 20%), image-level FM agreement sits at AUROC = 0.50 &plusmn; 0.01 &mdash; chance. Confident Learning fails identically: boundary erosion is a spatial perturbation, but global pooling collapses the feature map into a single vector, discarding the sub-image detail where boundary errors reside. Patch-level inter-FM agreement remains an open problem."
+    figures:
+      - src: "/assets/img/papers/vfm-disagreement-seg_baselines.png"
+        caption: "AUROC for boundary-erosion detection. Blue: FM disagreement; red: Confident Learning (cross-validated, multiclass). Dashed: chance (0.50)."
+
+  - heading: "Supplementary Figures"
+    figures:
+      - src: "/assets/img/papers/vfm-disagreement-suppl_agree_disagree.png"
+        caption: "Images that models agree on (top) vs. disagree on (bottom), CIFAR-100 test set. Each image is annotated with its disagreement score D (0 = perfect agreement, 1 = no shared neighbors)."
+      - src: "/assets/img/papers/vfm-disagreement-suppl_tsne_disagree.png"
+        caption: "t-SNE of DINOv2-B features (CIFAR-100, 3,000 samples): (a) colored by class label; (b) colored by inter-FM disagreement (red = high, green = low)."
+      - src: "/assets/img/papers/vfm-disagreement-suppl_selection.png"
+        caption: "Sample selection at 10% budget (CIFAR-100, 3,000 samples): which samples each strategy selects."
+      - src: "/assets/img/papers/vfm-disagreement-suppl_pca_nn.png"
+        caption: "PCA of per-model kNN neighborhoods (CIFAR-100): star = query image; colored dots = each model's top-15 neighbors."
+      - src: "/assets/img/papers/vfm-disagreement-suppl_retrieval.png"
+        caption: "Top-5 kNN retrieval per model (CIFAR-100). Rows 1&ndash;3: easy queries (low disagreement); rows 4&ndash;6: hard queries (high disagreement)."
+      - src: "/assets/img/papers/vfm-disagreement-suppl_erosion.png"
+        caption: "Boundary erosion examples (ADE20K). Row 1: input images. Row 2: clean segmentation masks. Row 3: image overlay with eroded boundaries."
+
+  - heading: "Takeaways"
+    bullets:
+      - "<strong>Select ensemble members by paradigm diversity</strong>, not scale: same-paradigm pairs always hurt, cross-paradigm pairs almost always help"
+      - "<strong>Label samples by geometric coverage</strong> (k-center style), not by difficulty: label efficiency is a coverage problem"
+      - "<strong>Audit spatial annotations at the patch level</strong>: image-level FM agreement and Confident Learning are both at chance for boundary errors"
+      - "<strong>Inter-FM disagreement is a stable, seed-invariant signal</strong> (&rho; = 1.00 across seeds) derived entirely from fixed representations"
+
+  - heading: "Citation"
+    text: "If you use this work in your research, please cite:"
+    code: |
+      @article{nwoye2026agreement,
+        title={Agreement in Disagreement: Probing Consensus Across Vision Foundation Model Paradigms and Tasks},
+        author={Nwoye, Chinedu and Perez, Alejandra and Rau, Anita and Lu, Jingpei and He, Zhuohong and Schmidt, Adam and Jamal, Muhammad Abdullah and Mohareri, Omid},
+        journal={arXiv preprint arXiv:2612.23452},
+        year={2026}
+      }

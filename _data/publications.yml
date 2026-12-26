@@ -53,6 +53,8 @@
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2511.03769"
+    - label: journal
+      url: "https://www.nature.com/articles/s41551-026-01841-1"
 
 - title: "iMED: A multi-endoscope dataset for surgical 3D perception"
   authors: "S. Bonilla, F. Jiang, C. Nwoye, J. Lu, K. Reardon, et al."
@@ -113,6 +115,40 @@
       url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9lKxBUoAAAAJ&citation_for_view=9lKxBUoAAAAJ:5awf1xo2G04C"
     - label: arXiv
       url: "https://iris.uniroma1.it/bitstream/11573/1775690/2/Federiconi_preprint_Understanding-Tool-Tissue_2026.pdf.pdf"
+
+- title: "Agreement in Disagreement: Probing Consensus Across Vision Foundation Model Paradigms and Tasks"
+  authors: "C. Nwoye, A. Perez, A. Rau, J. Lu, Z. He, A. Schmidt, M.A. Jamal, O. Mohareri"
+  venue: "arXiv 2026"
+  year: 2026
+  icon: "assets/img/pubs/agreement-disagreement.svg"
+  desc: "Probing where vision foundation models agree and disagree across paradigms and tasks to understand consensus and failure modes."
+  first_author: true
+  project_page: vfm_disagreement
+  links:
+    - label: arXiv
+      url: "https://arxiv.org/abs/2612.23452"
+
+- title: "Not as Specialized as You Think: Auditing In-Domain Retention after VLM Post-Training"
+  authors: "A. Perez, A. Rau, C. Nwoye, O. Mohareri, M.A. Jamal"
+  venue: "arXiv 2026"
+  year: 2026
+  icon: "assets/img/pubs/retention-audit.svg"
+  desc: "Auditing whether vision-language post-training preserves in-domain knowledge instead of only specializing to the target task."
+  first_author: false
+  links:
+    - label: arXiv
+      url: "https://arxiv.org/abs/2611.38139"
+
+- title: "Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining"
+  authors: "J.J. Han, A. Schmidt, M.A. Jamal, C. Nwoye, A. Rau, J.Y. Wu, O. Mohareri"
+  venue: "arXiv 2026"
+  year: 2026
+  icon: "assets/img/pubs/surgical-vfm.svg"
+  desc: "Empirical comparison of freezing, finetuning, and in-domain pretraining strategies for surgical vision foundation models."
+  first_author: false
+  links:
+    - label: arXiv
+      url: "https://arxiv.org/abs/2612.40294"
 
 - title: "On the role of depth in surgical vision foundation models: an empirical study of RGB-D pre-training"
   authors: "J.J. Han, A. Schmidt, M.A. Jamal, C. Nwoye, A. Rau, J.Y. Wu, O. Mohareri"

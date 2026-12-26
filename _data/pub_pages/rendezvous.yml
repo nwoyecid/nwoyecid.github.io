@@ -100,3 +100,16 @@ sections:
     extra_figures:
       - src: "/assets/img/papers/rendezvous-qualitative-top.png"
         caption: "Qualitative results showing top triplet predictions on challenging surgical scenes with multiple tools and overlapping actions."
+  
+  - heading: "Citation"
+    text: "If you use this work or CholecT50 dataset in your research, please cite:"
+    code: |
+      @article{nwoye2022rendezvous,
+        title={Rendezvous: Attention mechanisms for the recognition of surgical action triplets in endoscopic videos},
+        author={Nwoye, Chinedu Innocent and Yu, Tong and Gonzalez, Cristians and Seeliger, Barbara and Mascagni, Pietro and Mutter, Didier and Marescaux, Jacques and Padoy, Nicolas},
+        journal={Medical Image Analysis},
+        volume={78},
+        pages={102433},
+        year={2022},
+        publisher={Elsevier}
+      }

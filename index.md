@@ -129,7 +129,7 @@ title: Home
            data-gs-hindex="{{ site.data.profile.scholar_gs_hindex }}"
            data-ss-citations="{{ site.data.profile.scholar_ss_citations }}"
            data-ss-hindex="{{ site.data.profile.scholar_ss_hindex }}"
-           data-pre2018="{{ site.data.profile.scholar_citations_pre2018 }}">
+           data-pre2019="{{ site.data.profile.scholar_citations_pre2019 }}">
         <div class="scholar-inline-chart">
           {% assign max_count = 0 %}
           {% for entry in site.data.profile.scholar_citations_per_year %}
@@ -267,11 +267,11 @@ title: Home
   var gsH = parseFloat(el.dataset.gsHindex);
   var ssH = parseFloat(el.dataset.ssHindex);
   var padH = gsH / ssH;
-  var pre2018 = parseInt(el.dataset.pre2018) || 0;
+  var pre2019 = parseInt(el.dataset.pre2019) || 0;
 
-  // Total citations = sum of per-year counts (Google Scholar) + pre-2018 offset.
+  // Total citations = sum of per-year counts (Google Scholar) + pre-2019 offset.
   // This keeps the displayed total consistent with the bar chart.
-  var total = pre2018;
+  var total = pre2019;
   document.querySelectorAll('#scholarMetrics .si-bar-col').forEach(function(col){
     total += parseInt(col.title) || 0;
   });

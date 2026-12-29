@@ -65,16 +65,14 @@ scholar_ss_citations: 1480
 scholar_ss_hindex: 17
 
 # Citations received before the first year tracked in
-# scholar_citations_per_year (2015-2017 combined).
-scholar_citations_pre2018: 20
+# scholar_citations_per_year (2015-2018 combined).
+scholar_citations_pre2019: 28
 
 # Per-year citation counts from Google Scholar.
 # The displayed total is computed as the sum of these counts
-# plus scholar_citations_pre2018, so it always matches the chart.
+# plus scholar_citations_pre2019, so it always matches the chart.
 # Last updated: Dec 2026
-scholar_citations_per_year: # (2015-2017: 20 citations)
-  - year: 2018
-    count: 8
+scholar_citations_per_year: # (2015-2018: 28 citations)
   - year: 2019
     count: 10
   - year: 2020
@@ -86,8 +84,8 @@ scholar_citations_per_year: # (2015-2017: 20 citations)
   - year: 2023
     count: 236
   - year: 2024
-    count: 260
+    count: 263
   - year: 2025
-    count: 509
+    count: 481
   - year: 2026
     count: 775

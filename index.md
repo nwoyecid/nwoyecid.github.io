@@ -128,7 +128,8 @@ title: Home
            data-gs-citations="{{ site.data.profile.scholar_gs_citations }}"
            data-gs-hindex="{{ site.data.profile.scholar_gs_hindex }}"
            data-ss-citations="{{ site.data.profile.scholar_ss_citations }}"
-           data-ss-hindex="{{ site.data.profile.scholar_ss_hindex }}">
+           data-ss-hindex="{{ site.data.profile.scholar_ss_hindex }}"
+           data-pre2018="{{ site.data.profile.scholar_citations_pre2018 }}">
         <div class="scholar-inline-chart">
           {% assign max_count = 0 %}
           {% for entry in site.data.profile.scholar_citations_per_year %}
@@ -263,20 +264,23 @@ title: Home
 <script>
 (function(){
   var el = document.getElementById('scholarMetrics');
-  var gsCit = parseFloat(el.dataset.gsCitations);
   var gsH = parseFloat(el.dataset.gsHindex);
-  var ssCit = parseFloat(el.dataset.ssCitations);
   var ssH = parseFloat(el.dataset.ssHindex);
-  var padCit = gsCit / ssCit;
   var padH = gsH / ssH;
+  var pre2018 = parseInt(el.dataset.pre2018) || 0;
 
-  fetch('https://api.semanticscholar.org/graph/v1/author/40992763?fields=citationCount,hIndex')
+  // Total citations = sum of per-year counts (Google Scholar) + pre-2018 offset.
+  // This keeps the displayed total consistent with the bar chart.
+  var total = pre2018;
+  document.querySelectorAll('#scholarMetrics .si-bar-col').forEach(function(col){
+    total += parseInt(col.title) || 0;
+  });
+  document.getElementById('metricCitations').textContent = total.toLocaleString() + '+';
+
+  // h-index still updates live from Semantic Scholar with padding.
+  fetch('https://api.semanticscholar.org/graph/v1/author/40992763?fields=hIndex')
     .then(function(r){ return r.json(); })
     .then(function(d){
-      if(d.citationCount != null){
-        var adjusted = Math.round(d.citationCount * padCit);
-        document.getElementById('metricCitations').textContent = adjusted.toLocaleString() + '+';
-      }
       if(d.hIndex != null){
         var adjusted = Math.round(d.hIndex * padH);
         document.getElementById('metricHIndex').textContent = adjusted;
